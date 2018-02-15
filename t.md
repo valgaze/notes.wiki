@@ -2,7 +2,7 @@
 
 `react-sketchapp` is bundled with lots of examples!
 
-If you're having trouble or are new to the command line or npm, see the **[detailed setup instructions below](#Running-the-examples-from-scratch)**
+If you're having trouble or are new to the command line or npm, see the **[detailed setup instructions below](#running-the-examples-from-scratch)**
 
 ### [Basic setup](https://github.com/airbnb/react-sketchapp/tree/master/examples/basic-setup)
 ![examples-basic](https://cloud.githubusercontent.com/assets/591643/24778192/1f0684ec-1ade-11e7-866b-b11bb60ac109.png)
